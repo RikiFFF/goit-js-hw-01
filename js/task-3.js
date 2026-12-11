@@ -1,5 +1,5 @@
 function getElementWidth(content, padding, border) {
-  const width = `${content + padding * 2 + border * 2}`;
+  const width = content + padding * 2 + border * 2;
   return width;
 }
 
